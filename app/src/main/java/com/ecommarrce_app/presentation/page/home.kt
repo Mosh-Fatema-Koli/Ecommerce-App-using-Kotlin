@@ -61,13 +61,17 @@ fun HomeScreen() {
                     shape = RoundedCornerShape(16.dp),
                     colors = CardDefaults.cardColors(containerColor = Color(0xFFEDE7F6))
                 ) {
-                    Box(contentAlignment = Alignment.Center) {
+                    Box(
+                        modifier = Modifier.fillMaxSize(), // ✅ Ensure Box fills the card
+                        contentAlignment = Alignment.Center
+                    ) {
                         Text(
                             text = "Welcome to Home Screen!",
                             fontSize = 20.sp,
                             fontWeight = FontWeight.Bold,
                             color = Color(0xFF6200EE),
-                            textAlign = TextAlign.Center
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.fillMaxWidth() // ✅ Ensures horizontal centering for multi-line text
                         )
                     }
                 }
